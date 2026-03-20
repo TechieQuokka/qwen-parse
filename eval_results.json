@@ -1,0 +1,3735 @@
+[
+  {
+    "id": 41905,
+    "query": "What is the latitude and longitude of the IP addresses '74.125.24.100' and '74.125.24.101'?",
+    "expected": [
+      {
+        "name": "get_ip_location",
+        "arguments": {
+          "ip": "74.125.24.100"
+        }
+      },
+      {
+        "name": "get_ip_location",
+        "arguments": {
+          "ip": "74.125.24.101"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_ip_location",
+        "arguments": {
+          "ip": "74.125.24.100"
+        }
+      },
+      {
+        "name": "get_ip_location",
+        "arguments": {
+          "ip": "74.125.24.101"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"get_ip_location\", \"arguments\": {\"ip\": \"74.125.24.100\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_ip_location\", \"arguments\": {\"ip\": \"74.125.24.101\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 7296,
+    "query": "I'm creating a word puzzle for different age groups. I need 7 easy words for kids, 14 medium words for teens, and 20 hard words for adults.",
+    "expected": [
+      {
+        "name": "produce_mixy_words_list",
+        "arguments": {
+          "amount": 7,
+          "difficulty": "easy"
+        }
+      },
+      {
+        "name": "produce_mixy_words_list",
+        "arguments": {
+          "amount": 14,
+          "difficulty": "medium"
+        }
+      },
+      {
+        "name": "produce_mixy_words_list",
+        "arguments": {
+          "amount": 20,
+          "difficulty": "hard"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "produce_mixy_words_list",
+        "arguments": {
+          "amount": 7,
+          "difficulty": "easy"
+        }
+      },
+      {
+        "name": "produce_mixy_words_list",
+        "arguments": {
+          "amount": 14,
+          "difficulty": "medium"
+        }
+      },
+      {
+        "name": "produce_mixy_words_list",
+        "arguments": {
+          "amount": 20,
+          "difficulty": "hard"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"produce_mixy_words_list\", \"arguments\": {\"amount\": 7, \"difficulty\": \"easy\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"produce_mixy_words_list\", \"arguments\": {\"amount\": 14, \"difficulty\": \"medium\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"produce_mixy_words_list\", \"arguments\": {\"amount\": 20, \"difficulty\": \"hard\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 1639,
+    "query": "Retrieve information for a vehicle with VIN 5XYZU3LA3DG123456.",
+    "expected": [
+      {
+        "name": "v1_vinlookup",
+        "arguments": {
+          "vin": "5XYZU3LA3DG123456"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "v1_vinlookup",
+        "arguments": {
+          "vin": "5XYZU3LA3DG123456"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"v1_vinlookup\", \"arguments\": {\"vin\": \"5XYZU3LA3DG123456\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 48598,
+    "query": "Retrieve a random fake bank record with ID 987.",
+    "expected": [
+      {
+        "name": "random_bank_by_id",
+        "arguments": {
+          "is_id": 987
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "random_bank_by_id",
+        "arguments": {
+          "is_id": 987
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"random_bank_by_id\", \"arguments\": {\"is_id\": 987}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 18024,
+    "query": "What is the FLAMES score for the names 'John' and 'Mary'?",
+    "expected": [
+      {
+        "name": "flame",
+        "arguments": {
+          "fname": "John",
+          "sname": "Mary"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "flame",
+        "arguments": {
+          "sname": "Mary",
+          "fname": "John"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"flame\", \"arguments\": {\"sname\": \"Mary\", \"fname\": \"John\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 16049,
+    "query": "Place a small order at the Whole Foods located at 789 Red Boulevard. I need to order cheese, yogurt, and butter.",
+    "expected": [
+      {
+        "name": "whole_foods_order",
+        "arguments": {
+          "store_location": "789 Red Boulevard",
+          "item_list": [
+            "cheese",
+            "yogurt",
+            "butter"
+          ],
+          "order_size": "small"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "whole_foods_order",
+        "arguments": {
+          "store_location": "789 Red Boulevard",
+          "item_list": [
+            "cheese",
+            "yogurt",
+            "butter"
+          ],
+          "order_size": "small"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"whole_foods_order\", \"arguments\": {\"store_location\": \"789 Red Boulevard\", \"item_list\": [\"cheese\", \"yogurt\", \"butter\"], \"order_size\": \"small\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 14628,
+    "query": "Compute the Euclidean distance between points (10, 10) and (20, 20).",
+    "expected": [
+      {
+        "name": "euclidean_distance",
+        "arguments": {
+          "point_a": [
+            10,
+            10
+          ],
+          "point_b": [
+            20,
+            20
+          ]
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "euclidean_distance",
+        "arguments": {
+          "point_a": "10,10",
+          "point_b": "20,20"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"euclidean_distance\", \"arguments\": {\"point_a\": \"10,10\", \"point_b\": \"20,20\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 9144,
+    "query": "Retrieve news on COVID-19 from the Health section in English for the US.",
+    "expected": [
+      {
+        "name": "topic_news_by_section",
+        "arguments": {
+          "section": "Health",
+          "topic": "COVID-19",
+          "lang": "en",
+          "country": "US"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "topic_news_by_section",
+        "arguments": {
+          "section": "Health",
+          "topic": "COVID-19",
+          "lang": "en",
+          "country": "US"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"topic_news_by_section\", \"arguments\": {\"section\": \"Health\", \"topic\": \"COVID-19\", \"lang\": \"en\", \"country\": \"US\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 48265,
+    "query": "What are some fake Google autocomplete suggestions for 'how to', 'do a backflip', and 'safely'? Also, provide the cast and crew of the movie 'The Dark Knight'.",
+    "expected": [
+      {
+        "name": "google_fake_autocomplete",
+        "arguments": {
+          "text1": "how to",
+          "text2": "do a backflip",
+          "text3": "safely"
+        }
+      },
+      {
+        "name": "title_cast_crew",
+        "arguments": {
+          "is_id": "tt0468569"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "google_fake_autocomplete",
+        "arguments": {
+          "text1": "how to",
+          "text2": "do a backflip",
+          "text3": "safely"
+        }
+      },
+      {
+        "name": "title_cast_crew",
+        "arguments": {
+          "is_id": "The Dark Knight"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"google_fake_autocomplete\", \"arguments\": {\"text1\": \"how to\", \"text2\": \"do a backflip\", \"text3\": \"safely\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"title_cast_crew\", \"arguments\": {\"is_id\": \"The Dark Knight\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 6717,
+    "query": "Find the 7th smallest number in the list [12, 34, 56, 78, 90, 23, 45, 67].",
+    "expected": [
+      {
+        "name": "find_kth_smallest_number",
+        "arguments": {
+          "nums": [
+            12,
+            34,
+            56,
+            78,
+            90,
+            23,
+            45,
+            67
+          ],
+          "k": 7
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "find_kth_smallest_number",
+        "arguments": {
+          "nums": "[12, 34, 56, 78, 90, 23, 45, 67]",
+          "k": 7
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"find_kth_smallest_number\", \"arguments\": {\"nums\": \"[12, 34, 56, 78, 90, 23, 45, 67]\", \"k\": 7}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 44348,
+    "query": "Determine the CAGR for an investment growing from 750 to 1500 over 3 years, and find the least common multiple of 7 and 9.",
+    "expected": [
+      {
+        "name": "cagr",
+        "arguments": {
+          "start_value": 750,
+          "end_value": 1500,
+          "years": 3
+        }
+      },
+      {
+        "name": "least_common_multiple",
+        "arguments": {
+          "a": 7,
+          "b": 9
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "cagr",
+        "arguments": {
+          "start_value": 750,
+          "end_value": 1500,
+          "years": 3
+        }
+      },
+      {
+        "name": "least_common_multiple",
+        "arguments": {
+          "a": 7,
+          "b": 9
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"cagr\", \"arguments\": {\"start_value\": 750, \"end_value\": 1500, \"years\": 3}}\n</tool_call>\n<tool_call>\n{\"name\": \"least_common_multiple\", \"arguments\": {\"a\": 7, \"b\": 9}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 48540,
+    "query": "What are the responses from endpoints number 2, 7, and 10 using the default API key?",
+    "expected": [
+      {
+        "name": "dinotest",
+        "arguments": {
+          "num": "2"
+        }
+      },
+      {
+        "name": "dinotest",
+        "arguments": {
+          "num": "7"
+        }
+      },
+      {
+        "name": "dinotest",
+        "arguments": {
+          "num": "10"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "dinotest",
+        "arguments": {
+          "num": "2"
+        }
+      },
+      {
+        "name": "dinotest",
+        "arguments": {
+          "num": "7"
+        }
+      },
+      {
+        "name": "dinotest",
+        "arguments": {
+          "num": "10"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"dinotest\", \"arguments\": {\"num\": \"2\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"dinotest\", \"arguments\": {\"num\": \"7\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"dinotest\", \"arguments\": {\"num\": \"10\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 58469,
+    "query": "What is the geocoding information for the address 1600 Pennsylvania Avenue, Washington, DC?",
+    "expected": [
+      {
+        "name": "search_php",
+        "arguments": {
+          "api": "YOUR_API_KEY",
+          "q": "1600 Pennsylvania Avenue, Washington, DC"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "search_php",
+        "arguments": {
+          "api": "your_api_key",
+          "q": "1600 Pennsylvania Avenue, Washington, DC"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"search_php\", \"arguments\": {\"api\": \"your_api_key\", \"q\": \"1600 Pennsylvania Avenue, Washington, DC\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 35741,
+    "query": "I'm curious about the WNBA team standings for the year 2021. Could you also provide the league standings for the previous year?",
+    "expected": [
+      {
+        "name": "wnba_standings",
+        "arguments": {
+          "year": "2021",
+          "group": "league"
+        }
+      },
+      {
+        "name": "wnba_standings",
+        "arguments": {
+          "year": "2020",
+          "group": "league"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "wnba_standings",
+        "arguments": {
+          "year": "2021"
+        }
+      },
+      {
+        "name": "wnba_standings",
+        "arguments": {
+          "year": "2020"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"wnba_standings\", \"arguments\": {\"year\": \"2021\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"wnba_standings\", \"arguments\": {\"year\": \"2020\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 5697,
+    "query": "Could you provide the air quality forecast for Berlin for the next 48 hours? Also, what about the forecast for Toronto for the next 96 hours?",
+    "expected": [
+      {
+        "name": "air_quality_forecast",
+        "arguments": {
+          "lat": 52,
+          "lon": 13,
+          "hours": 48
+        }
+      },
+      {
+        "name": "air_quality_forecast",
+        "arguments": {
+          "lat": 43,
+          "lon": -79,
+          "hours": 96
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "air_quality_forecast",
+        "arguments": {
+          "lat": 52,
+          "lon": 13,
+          "hours": 48
+        }
+      },
+      {
+        "name": "air_quality_forecast",
+        "arguments": {
+          "lat": 43,
+          "lon": -79,
+          "hours": 96
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"air_quality_forecast\", \"arguments\": {\"lat\": 52, \"lon\": 13, \"hours\": 48}}\n</tool_call>\n<tool_call>\n{\"name\": \"air_quality_forecast\", \"arguments\": {\"lat\": 43, \"lon\": -79, \"hours\": 96}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 38698,
+    "query": "Get the details of the pet with ID 2526 and fetch the product information for the item with ID 2728.",
+    "expected": [
+      {
+        "name": "getpetbyid",
+        "arguments": {
+          "petid": 2526
+        }
+      },
+      {
+        "name": "get_product",
+        "arguments": {
+          "is_id": 2728
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "getpetbyid",
+        "arguments": {
+          "petid": 2526
+        }
+      },
+      {
+        "name": "get_product",
+        "arguments": {
+          "is_id": 2728
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"getpetbyid\", \"arguments\": {\"petid\": 2526}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_product\", \"arguments\": {\"is_id\": 2728}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 27651,
+    "query": "How many permutations are there if you choose 3 elements from a set of 5 elements?",
+    "expected": [
+      {
+        "name": "permutation_count",
+        "arguments": {
+          "n": 5,
+          "k": 3
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "permutation_count",
+        "arguments": {
+          "n": 5,
+          "k": 3
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"permutation_count\", \"arguments\": {\"n\": 5, \"k\": 3}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 2082,
+    "query": "Search for YouTube videos about 'sustainable gardening' in Spanish, ordered by most recent this month, and get the first 10 reply comments for the comment with ID 1234567890 on TikTok video with ID 9876543210.",
+    "expected": [
+      {
+        "name": "youtube_search",
+        "arguments": {
+          "query": "sustainable gardening",
+          "lang": "es",
+          "order_by": "this_month"
+        }
+      },
+      {
+        "name": "get_reply_comment_by_id",
+        "arguments": {
+          "cid": 1234567890,
+          "aweme_id": 9876543210,
+          "count": 10
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "youtube_search",
+        "arguments": {
+          "query": "sustainable gardening",
+          "lang": "es",
+          "order_by": "this_month"
+        }
+      },
+      {
+        "name": "get_reply_comment_by_id",
+        "arguments": {
+          "cid": 1234567890,
+          "aweme_id": 9876543210,
+          "count": 10
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"youtube_search\", \"arguments\": {\"query\": \"sustainable gardening\", \"lang\": \"es\", \"order_by\": \"this_month\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_reply_comment_by_id\", \"arguments\": {\"cid\": 1234567890, \"aweme_id\": 9876543210, \"count\": 10}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 1952,
+    "query": "I need the block hash for Litecoin block index 12345, and what's the latest block number on the Optimism testnet?",
+    "expected": [
+      {
+        "name": "get_litecoin_block_hash",
+        "arguments": {
+          "i": 12345
+        }
+      },
+      {
+        "name": "current_block_number",
+        "arguments": {
+          "network": "testnet"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_litecoin_block_hash",
+        "arguments": {
+          "i": 12345
+        }
+      },
+      {
+        "name": "current_block_number",
+        "arguments": {
+          "network": "testnet"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"get_litecoin_block_hash\", \"arguments\": {\"i\": 12345}}\n</tool_call>\n<tool_call>\n{\"name\": \"current_block_number\", \"arguments\": {\"network\": \"testnet\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 6140,
+    "query": "Could you get the comments from the YouTube community post using the cursor 'mno345'? Also, what genres are available in Webtoon originals for Thai readers?",
+    "expected": [
+      {
+        "name": "community_post_comments",
+        "arguments": {
+          "cursor": "mno345"
+        }
+      },
+      {
+        "name": "originals_genres_list",
+        "arguments": {
+          "language": "th"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "community_post_comments",
+        "arguments": {
+          "cursor": "mno345"
+        }
+      },
+      {
+        "name": "originals_genres_list",
+        "arguments": {
+          "language": "th"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"community_post_comments\", \"arguments\": {\"cursor\": \"mno345\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"originals_genres_list\", \"arguments\": {\"language\": \"th\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 14328,
+    "query": "Are there any differences in the brands available for Letter and A4 formats?",
+    "expected": [
+      {
+        "name": "label_template_brands",
+        "arguments": {
+          "format": "Letter"
+        }
+      },
+      {
+        "name": "label_template_brands",
+        "arguments": {
+          "format": "A4"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "label_template_brands",
+        "arguments": {
+          "format": "Letter"
+        }
+      },
+      {
+        "name": "label_template_brands",
+        "arguments": {
+          "format": "A4"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"label_template_brands\", \"arguments\": {\"format\": \"Letter\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"label_template_brands\", \"arguments\": {\"format\": \"A4\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 15247,
+    "query": "I need to know the singles of artist '67890' starting from the 5th one, and also fetch the followers of 'https://soundcloud.com/atlantic-records-uk' with a limit of 20.",
+    "expected": [
+      {
+        "name": "artist_singles",
+        "arguments": {
+          "is_id": "67890",
+          "offset": "5"
+        }
+      },
+      {
+        "name": "list_user_followers",
+        "arguments": {
+          "user": "https://soundcloud.com/atlantic-records-uk",
+          "limit": 20
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "artist_singles",
+        "arguments": {
+          "is_id": "67890",
+          "offset": "5"
+        }
+      },
+      {
+        "name": "list_user_followers",
+        "arguments": {
+          "limit": 20,
+          "user": "https://soundcloud.com/atlantic-records-uk"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"artist_singles\", \"arguments\": {\"is_id\": \"67890\", \"offset\": \"5\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"list_user_followers\", \"arguments\": {\"limit\": 20, \"user\": \"https://soundcloud.com/atlantic-records-uk\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 33118,
+    "query": "Could you provide SSL details for 'secure.net' and 'info.org' without extended information?",
+    "expected": [
+      {
+        "name": "check",
+        "arguments": {
+          "domain": "secure.net",
+          "extended": "false"
+        }
+      },
+      {
+        "name": "check",
+        "arguments": {
+          "domain": "info.org",
+          "extended": "false"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "check",
+        "arguments": {
+          "domain": "secure.net"
+        }
+      },
+      {
+        "name": "check",
+        "arguments": {
+          "domain": "info.org"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"check\", \"arguments\": {\"domain\": \"secure.net\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"check\", \"arguments\": {\"domain\": \"info.org\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 39453,
+    "query": "What are the schedules for women's tennis tournaments in 2022 and 2023?",
+    "expected": [
+      {
+        "name": "tournaments",
+        "arguments": {
+          "tour_code": "wta",
+          "season_id": 2022
+        }
+      },
+      {
+        "name": "tournaments",
+        "arguments": {
+          "tour_code": "wta",
+          "season_id": 2023
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "tournaments",
+        "arguments": {
+          "tour_code": "wta",
+          "season_id": 2022
+        }
+      },
+      {
+        "name": "tournaments",
+        "arguments": {
+          "tour_code": "wta",
+          "season_id": 2023
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"tournaments\", \"arguments\": {\"tour_code\": \"wta\", \"season_id\": 2022}}\n</tool_call>\n<tool_call>\n{\"name\": \"tournaments\", \"arguments\": {\"tour_code\": \"wta\", \"season_id\": 2023}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 1739,
+    "query": "Calculate the neuronal activity rate with a synaptic input rate of 100 inputs per second, a synaptic weight of 0.5, and a decay constant of 0.05. Also, find the equilibrium index of the list [1, 3, 5, 7, 9].",
+    "expected": [
+      {
+        "name": "neuronal_activity_rate",
+        "arguments": {
+          "synaptic_input_rate": 100,
+          "synaptic_weight": 0.5,
+          "decay_constant": 0.05
+        }
+      },
+      {
+        "name": "find_equilibrium_index",
+        "arguments": {
+          "arr": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "neuronal_activity_rate",
+        "arguments": {
+          "synaptic_input_rate": 100,
+          "synaptic_weight": 0.5,
+          "decay_constant": 0.05
+        }
+      },
+      {
+        "name": "find_equilibrium_index",
+        "arguments": {
+          "arr": "[1, 3, 5, 7, 9]"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"neuronal_activity_rate\", \"arguments\": {\"synaptic_input_rate\": 100, \"synaptic_weight\": 0.5, \"decay_constant\": 0.05}}\n</tool_call>\n<tool_call>\n{\"name\": \"find_equilibrium_index\", \"arguments\": {\"arr\": \"[1, 3, 5, 7, 9]\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 36781,
+    "query": "A scientist is working on a project that requires them to calculate the potential energy of a particle with a charge of -2.0 x 10^-19 C in voltages of -100 V, 0 V, and 100 V. Can you assist them using the 'potential_energy' function?",
+    "expected": [
+      {
+        "name": "potential_energy",
+        "arguments": {
+          "charge": -2e-19,
+          "voltage": -100
+        }
+      },
+      {
+        "name": "potential_energy",
+        "arguments": {
+          "charge": -2e-19,
+          "voltage": 0
+        }
+      },
+      {
+        "name": "potential_energy",
+        "arguments": {
+          "charge": -2e-19,
+          "voltage": 100
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "potential_energy",
+        "arguments": {
+          "charge": -2e-19,
+          "voltage": -100
+        }
+      },
+      {
+        "name": "potential_energy",
+        "arguments": {
+          "charge": -2e-19,
+          "voltage": 0
+        }
+      },
+      {
+        "name": "potential_energy",
+        "arguments": {
+          "charge": -2e-19,
+          "voltage": 100
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"potential_energy\", \"arguments\": {\"charge\": -2e-19, \"voltage\": -100}}\n</tool_call>\n<tool_call>\n{\"name\": \"potential_energy\", \"arguments\": {\"charge\": -2e-19, \"voltage\": 0}}\n</tool_call>\n<tool_call>\n{\"name\": \"potential_energy\", \"arguments\": {\"charge\": -2e-19, \"voltage\": 100}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 13031,
+    "query": "Count the occurrences of each fruit in the list ['apple', 'banana', 'apple', 'orange', 'banana', 'banana'].",
+    "expected": [
+      {
+        "name": "count_occurrences",
+        "arguments": {
+          "lst": [
+            "apple",
+            "banana",
+            "apple",
+            "orange",
+            "banana",
+            "banana"
+          ]
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "count_occurrences",
+        "arguments": {
+          "lst": [
+            "apple",
+            "banana",
+            "apple",
+            "orange",
+            "banana",
+            "banana"
+          ]
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"count_occurrences\", \"arguments\": {\"lst\": [\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"banana\"]}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 46925,
+    "query": "Generate a recipe using beef as the main ingredient and retrieve a random dinner recipe containing mushrooms.",
+    "expected": [
+      {
+        "name": "generate_recipe",
+        "arguments": {
+          "ingredient": "beef"
+        }
+      },
+      {
+        "name": "dinner_ingredient",
+        "arguments": {
+          "ingredient": "mushrooms"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "generate_recipe",
+        "arguments": {
+          "ingredient": "beef"
+        }
+      },
+      {
+        "name": "dinner_ingredient",
+        "arguments": {
+          "ingredient": "mushrooms"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"generate_recipe\", \"arguments\": {\"ingredient\": \"beef\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"dinner_ingredient\", \"arguments\": {\"ingredient\": \"mushrooms\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 42590,
+    "query": "I want to know the total active days for user 'leetcodeking' and execute the code 'for i in range(5): print(i)' using the Safe Exam API.",
+    "expected": [
+      {
+        "name": "gettotalactivedays",
+        "arguments": {
+          "username": "leetcodeking"
+        }
+      },
+      {
+        "name": "judget0",
+        "arguments": {
+          "code": "for i in range(5): print(i)"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "gettotalactivedays",
+        "arguments": {
+          "username": "leetcodeking"
+        }
+      },
+      {
+        "name": "judget0",
+        "arguments": {
+          "code": "for i in range(5): print(i)"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"gettotalactivedays\", \"arguments\": {\"username\": \"leetcodeking\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"judget0\", \"arguments\": {\"code\": \"for i in range(5): print(i)\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 45962,
+    "query": "Retrieve the details of a creator with creator_id 12345 from Patreon.",
+    "expected": [
+      {
+        "name": "details",
+        "arguments": {
+          "creator_id": 12345
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "details",
+        "arguments": {
+          "creator_id": 12345
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"details\", \"arguments\": {\"creator_id\": 12345}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 35713,
+    "query": "Find the smallest and the 6th smallest number in the list [23, 25, 27, 29, 31, 24, 26, 28, 30].",
+    "expected": [
+      {
+        "name": "find_kth_smallest_number",
+        "arguments": {
+          "nums": [
+            23,
+            25,
+            27,
+            29,
+            31,
+            24,
+            26,
+            28,
+            30
+          ],
+          "k": 1
+        }
+      },
+      {
+        "name": "find_kth_smallest_number",
+        "arguments": {
+          "nums": [
+            23,
+            25,
+            27,
+            29,
+            31,
+            24,
+            26,
+            28,
+            30
+          ],
+          "k": 6
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "find_kth_smallest_number",
+        "arguments": {
+          "nums": "[23, 25, 27, 29, 31, 24, 26, 28, 30]",
+          "k": 1
+        }
+      },
+      {
+        "name": "find_kth_smallest_number",
+        "arguments": {
+          "nums": "[23, 25, 27, 29, 31, 24, 26, 28, 30]",
+          "k": 6
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"find_kth_smallest_number\", \"arguments\": {\"nums\": \"[23, 25, 27, 29, 31, 24, 26, 28, 30]\", \"k\": 1}}\n</tool_call>\n<tool_call>\n{\"name\": \"find_kth_smallest_number\", \"arguments\": {\"nums\": \"[23, 25, 27, 29, 31, 24, 26, 28, 30]\", \"k\": 6}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 27493,
+    "query": "Fetch me 2 chess puzzles with a rating of 1100, focusing on the middlegame, from the Kings Gambit Accepted family, and ensure they have exactly 4 moves.",
+    "expected": [
+      {
+        "name": "advanced",
+        "arguments": {
+          "number_of_puzzles": 2,
+          "themes": "middlegame",
+          "rating": "1100",
+          "opening_family": "Kings_Gambit_Accepted",
+          "number_of_moves": 4
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "advanced",
+        "arguments": {
+          "number_of_puzzles": 2,
+          "rating": "1100",
+          "themes": "middlegame",
+          "opening_family": "Kings_Gambit_Accepted",
+          "number_of_moves": 4
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"advanced\", \"arguments\": {\"number_of_puzzles\": 2, \"rating\": \"1100\", \"themes\": \"middlegame\", \"opening_family\": \"Kings_Gambit_Accepted\", \"number_of_moves\": 4}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 14446,
+    "query": "What are the latitude and longitude coordinates of the IP address 8.8.8.8?",
+    "expected": [
+      {
+        "name": "get_ip_location",
+        "arguments": {
+          "ip": "8.8.8.8"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_ip_location",
+        "arguments": {
+          "ip": "8.8.8.8"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"get_ip_location\", \"arguments\": {\"ip\": \"8.8.8.8\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 29439,
+    "query": "Please log in users 'user10', 'user11', and 'user12' with passwords 'pass10', 'pass11', and 'pass12' using the 'loginuser' function.",
+    "expected": [
+      {
+        "name": "loginuser",
+        "arguments": {
+          "username": "user10",
+          "password": "pass10"
+        }
+      },
+      {
+        "name": "loginuser",
+        "arguments": {
+          "username": "user11",
+          "password": "pass11"
+        }
+      },
+      {
+        "name": "loginuser",
+        "arguments": {
+          "username": "user12",
+          "password": "pass12"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "loginuser",
+        "arguments": {
+          "username": "user10",
+          "password": "pass10"
+        }
+      },
+      {
+        "name": "loginuser",
+        "arguments": {
+          "username": "user11",
+          "password": "pass11"
+        }
+      },
+      {
+        "name": "loginuser",
+        "arguments": {
+          "username": "user12",
+          "password": "pass12"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"loginuser\", \"arguments\": {\"username\": \"user10\", \"password\": \"pass10\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"loginuser\", \"arguments\": {\"username\": \"user11\", \"password\": \"pass11\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"loginuser\", \"arguments\": {\"username\": \"user12\", \"password\": \"pass12\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 38618,
+    "query": "Check if the number 54748 is an Armstrong number. Then, convert the date '2022-01-01' from 'YYYY-MM-DD' format to 'YYYY.MM.DD' format. Finally, generate a random string of length 15 with only uppercase letters.",
+    "expected": [
+      {
+        "name": "is_armstrong_number",
+        "arguments": {
+          "num": 54748
+        }
+      },
+      {
+        "name": "format_date",
+        "arguments": {
+          "date": "2022-01-01",
+          "input_format": "%Y-%m-%d",
+          "output_format": "%Y.%m.%d"
+        }
+      },
+      {
+        "name": "generate_random_string",
+        "arguments": {
+          "length": 15,
+          "uppercase": true,
+          "lowercase": false,
+          "digits": false,
+          "special_chars": false
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "is_armstrong_number",
+        "arguments": {
+          "num": 54748
+        }
+      },
+      {
+        "name": "format_date",
+        "arguments": {
+          "date": "2022-01-01",
+          "input_format": "%Y-%m-%d",
+          "output_format": "%Y.%m.%d"
+        }
+      },
+      {
+        "name": "generate_random_string",
+        "arguments": {
+          "length": 15,
+          "uppercase": true,
+          "lowercase": false,
+          "digits": false,
+          "special_chars": false
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"is_armstrong_number\", \"arguments\": {\"num\": 54748}}\n</tool_call>\n<tool_call>\n{\"name\": \"format_date\", \"arguments\": {\"date\": \"2022-01-01\", \"input_format\": \"%Y-%m-%d\", \"output_format\": \"%Y.%m.%d\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"generate_random_string\", \"arguments\": {\"length\": 15, \"uppercase\": true, \"lowercase\": false, \"digits\": false, \"special_chars\": false}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 18231,
+    "query": "Can you tell me if Pikachu can learn the move Thunderbolt?",
+    "expected": [
+      {
+        "name": "get_pokemon_move_info",
+        "arguments": {
+          "pokemon_name": "pikachu",
+          "move_name": "thunderbolt"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_pokemon_move_info",
+        "arguments": {
+          "pokemon_name": "pikachu",
+          "move_name": "thunderbolt"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"get_pokemon_move_info\", \"arguments\": {\"pokemon_name\": \"pikachu\", \"move_name\": \"thunderbolt\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 53046,
+    "query": "Can you get the current time token from the PubNub Network using 'yetAnotherCallback' as the callback? And what is the QR code image for a phone with ID 'fghij'?",
+    "expected": [
+      {
+        "name": "time",
+        "arguments": {
+          "callback": "yetAnotherCallback"
+        }
+      },
+      {
+        "name": "getqrcode",
+        "arguments": {
+          "phone_id": "fghij"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "time",
+        "arguments": {
+          "callback": "yetAnotherCallback"
+        }
+      },
+      {
+        "name": "getqrcode",
+        "arguments": {
+          "phone_id": "fghij"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"time\", \"arguments\": {\"callback\": \"yetAnotherCallback\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"getqrcode\", \"arguments\": {\"phone_id\": \"fghij\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 56970,
+    "query": "Find KFC locations in Arizona, in Phoenix on page 1, and in Tucson on page 2.",
+    "expected": [
+      {
+        "name": "get_all_kfc_locations_by_state_and_city",
+        "arguments": {
+          "state": "Arizona",
+          "city": "Phoenix",
+          "page": 1
+        }
+      },
+      {
+        "name": "get_all_kfc_locations_by_state_and_city",
+        "arguments": {
+          "state": "Arizona",
+          "city": "Tucson",
+          "page": 2
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_all_kfc_locations_by_state_and_city",
+        "arguments": {
+          "state": "Arizona",
+          "city": "Phoenix",
+          "page": 1
+        }
+      },
+      {
+        "name": "get_all_kfc_locations_by_state_and_city",
+        "arguments": {
+          "state": "Arizona",
+          "city": "Tucson",
+          "page": 2
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"get_all_kfc_locations_by_state_and_city\", \"arguments\": {\"state\": \"Arizona\", \"city\": \"Phoenix\", \"page\": 1}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_all_kfc_locations_by_state_and_city\", \"arguments\": {\"state\": \"Arizona\", \"city\": \"Tucson\", \"page\": 2}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 425,
+    "query": "Fetch 4 random adjectives that could be used to describe a luxurious car.",
+    "expected": [
+      {
+        "name": "getrandomword",
+        "arguments": {
+          "type": "adjective",
+          "count": 4
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "getrandomword",
+        "arguments": {
+          "type": "adjective",
+          "count": 4
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"getrandomword\", \"arguments\": {\"type\": \"adjective\", \"count\": 4}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 49729,
+    "query": "Search for a brewery in 'California' using the Open Brewery DB API.",
+    "expected": [
+      {
+        "name": "autocomplete",
+        "arguments": {
+          "query": "California"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "autocomplete",
+        "arguments": {
+          "query": "California"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"autocomplete\", \"arguments\": {\"query\": \"California\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 52810,
+    "query": "List the latest top tracks globally.",
+    "expected": [
+      {
+        "name": "list_top_tracks",
+        "arguments": {}
+      }
+    ],
+    "predicted": [
+      {
+        "name": "list_top_tracks",
+        "arguments": {}
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"list_top_tracks\", \"arguments\": {}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 10463,
+    "query": "Create a histogram for the number of hours people spend on social media daily. The data is [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] and use 6 bins.",
+    "expected": [
+      {
+        "name": "create_histogram",
+        "arguments": {
+          "data": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "bins": 6
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "create_histogram",
+        "arguments": {
+          "data": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "bins": 6
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"create_histogram\", \"arguments\": {\"data\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], \"bins\": 6}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 45753,
+    "query": "Retrieve the large thumbnail from 'https://example6.com', get the product details for product ID 321 from the RapidAPI demo project, and fetch the proxy test result information for user request ID 'jkl012'.",
+    "expected": [
+      {
+        "name": "get_2_thumbnail_ready",
+        "arguments": {
+          "size": "l",
+          "url": "https://example6.com"
+        }
+      },
+      {
+        "name": "get_product",
+        "arguments": {
+          "is_id": 321
+        }
+      },
+      {
+        "name": "retrieve_proxy_information",
+        "arguments": {
+          "is_id": "jkl012"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_2_thumbnail_ready",
+        "arguments": {
+          "size": "l",
+          "url": "https://example6.com"
+        }
+      },
+      {
+        "name": "get_product",
+        "arguments": {
+          "is_id": 321
+        }
+      },
+      {
+        "name": "retrieve_proxy_information",
+        "arguments": {
+          "is_id": "jkl012"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"get_2_thumbnail_ready\", \"arguments\": {\"size\": \"l\", \"url\": \"https://example6.com\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_product\", \"arguments\": {\"is_id\": 321}}\n</tool_call>\n<tool_call>\n{\"name\": \"retrieve_proxy_information\", \"arguments\": {\"is_id\": \"jkl012\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 27696,
+    "query": "Can you fetch the recent arrests from the Maricopa County Sheriff's Office in Arizona? Also, what's the latest activity time on Elon Musk's LinkedIn profile?",
+    "expected": [
+      {
+        "name": "recent",
+        "arguments": {
+          "source_id": "az-mcso"
+        }
+      },
+      {
+        "name": "get_profile_recent_activity_time",
+        "arguments": {
+          "linkedin_url": "https://www.linkedin.com/in/elonmusk"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "recent",
+        "arguments": {
+          "source_id": "maricopa_county_sheriffs_office",
+          "page": 1
+        }
+      },
+      {
+        "name": "get_profile_recent_activity_time",
+        "arguments": {
+          "linkedin_url": "https://www.linkedin.com/in/elonmusk"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"recent\", \"arguments\": {\"source_id\": \"maricopa_county_sheriffs_office\", \"page\": 1}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_profile_recent_activity_time\", \"arguments\": {\"linkedin_url\": \"https://www.linkedin.com/in/elonmusk\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 22298,
+    "query": "Please reverse the phrase 'Programming is fun!'",
+    "expected": [
+      {
+        "name": "reverse_string",
+        "arguments": {
+          "text": "Programming is fun!"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "reverse_string",
+        "arguments": {
+          "text": "Programming is fun!"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"reverse_string\", \"arguments\": {\"text\": \"Programming is fun!\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 18210,
+    "query": "Get historical data for 'TSLA' from January 1, 2023, and suggest auto-complete options for 'Tesla' in the stock market.",
+    "expected": [
+      {
+        "name": "get_5_history",
+        "arguments": {
+          "startdate": "2023-01-01",
+          "keyword": "TSLA"
+        }
+      },
+      {
+        "name": "market_auto_complete",
+        "arguments": {
+          "query": "Tesla"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_5_history",
+        "arguments": {
+          "startdate": "2023-01-01",
+          "keyword": "TSLA"
+        }
+      },
+      {
+        "name": "market_auto_complete",
+        "arguments": {
+          "query": "Tesla"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"get_5_history\", \"arguments\": {\"startdate\": \"2023-01-01\", \"keyword\": \"TSLA\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"market_auto_complete\", \"arguments\": {\"query\": \"Tesla\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 10189,
+    "query": "Fetch the EPS revisions for Apple Inc. (AAPL) from the NASDAQ exchange in the last week and month.",
+    "expected": [
+      {
+        "name": "eps_revisions",
+        "arguments": {
+          "symbol": "AAPL"
+        }
+      },
+      {
+        "name": "eps_revisions",
+        "arguments": {
+          "symbol": "AAPL",
+          "exchange": "NASDAQ"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "eps_revisions",
+        "arguments": {
+          "symbol": "AAPL",
+          "exchange": "NASDAQ"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"eps_revisions\", \"arguments\": {\"symbol\": \"AAPL\", \"exchange\": \"NASDAQ\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": false,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 14110,
+    "query": "Identify the entities in this sentence: 'Elon Musk, the CEO of Tesla, recently tweeted about a new project.'",
+    "expected": [
+      {
+        "name": "wrt_transformer",
+        "arguments": {
+          "payload": "Elon Musk, the CEO of Tesla, recently tweeted about a new project."
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "wrt_transformer",
+        "arguments": {
+          "payload": "Elon Musk, the CEO of Tesla, recently tweeted about a new project."
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"wrt_transformer\", \"arguments\": {\"payload\": \"Elon Musk, the CEO of Tesla, recently tweeted about a new project.\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 50036,
+    "query": "Get the product details of a Shein item with ID '789012' in Euros, sold in France.",
+    "expected": [
+      {
+        "name": "products_detail",
+        "arguments": {
+          "goods_id": "789012",
+          "currency": "EUR",
+          "country": "FR",
+          "language": "en"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "products_detail",
+        "arguments": {
+          "goods_id": "789012",
+          "currency": "EUR",
+          "country": "FR"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"products_detail\", \"arguments\": {\"goods_id\": \"789012\", \"currency\": \"EUR\", \"country\": \"FR\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 22059,
+    "query": "Simulate a roll of a 20-sided die.",
+    "expected": [
+      {
+        "name": "d_die",
+        "arguments": {
+          "die": 20
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "d_die",
+        "arguments": {
+          "die": 20
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"d_die\", \"arguments\": {\"die\": 20}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 6698,
+    "query": "Can you provide auto-complete suggestions for the term 'apartment' in Italy and 'casa' in Spain?",
+    "expected": [
+      {
+        "name": "auto_complete",
+        "arguments": {
+          "prefix": "apartment",
+          "country": "it"
+        }
+      },
+      {
+        "name": "auto_complete",
+        "arguments": {
+          "prefix": "casa",
+          "country": "es"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "auto_complete",
+        "arguments": {
+          "prefix": "apartment",
+          "country": "it"
+        }
+      },
+      {
+        "name": "auto_complete",
+        "arguments": {
+          "prefix": "casa",
+          "country": "es"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"auto_complete\", \"arguments\": {\"prefix\": \"apartment\", \"country\": \"it\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"auto_complete\", \"arguments\": {\"prefix\": \"casa\", \"country\": \"es\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 6078,
+    "query": "Check the existence of the email 'support@techhelp.org'.",
+    "expected": [
+      {
+        "name": "emailvalidation",
+        "arguments": {
+          "email": "support@techhelp.org"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "emailvalidation",
+        "arguments": {
+          "email": "support@techhelp.org"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"emailvalidation\", \"arguments\": {\"email\": \"support@techhelp.org\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 24898,
+    "query": "Can you provide an overview of trending music on Spotify's home page for the US and UK regions?",
+    "expected": [
+      {
+        "name": "get_home_page_overview",
+        "arguments": {
+          "region": "US"
+        }
+      },
+      {
+        "name": "get_home_page_overview",
+        "arguments": {
+          "region": "UK"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_home_page_overview",
+        "arguments": {
+          "region": "US"
+        }
+      },
+      {
+        "name": "get_home_page_overview",
+        "arguments": {
+          "region": "UK"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"get_home_page_overview\", \"arguments\": {\"region\": \"US\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_home_page_overview\", \"arguments\": {\"region\": \"UK\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 6338,
+    "query": "Check the job count for 'BigTechCo' with LinkedIn ID '67890'.",
+    "expected": [
+      {
+        "name": "get_company_jobs_count",
+        "arguments": {
+          "company_id": "67890"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_company_jobs_count",
+        "arguments": {
+          "company_id": "67890"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"get_company_jobs_count\", \"arguments\": {\"company_id\": \"67890\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 23526,
+    "query": "I need the UUIDs for 'LazarBeam', 'MrBeast', and 'Ninja' from Minecraft.",
+    "expected": [
+      {
+        "name": "username_to_uuid",
+        "arguments": {
+          "username": "LazarBeam"
+        }
+      },
+      {
+        "name": "username_to_uuid",
+        "arguments": {
+          "username": "MrBeast"
+        }
+      },
+      {
+        "name": "username_to_uuid",
+        "arguments": {
+          "username": "Ninja"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "username_to_uuid",
+        "arguments": {
+          "username": "LazarBeam"
+        }
+      },
+      {
+        "name": "username_to_uuid",
+        "arguments": {
+          "username": "MrBeast"
+        }
+      },
+      {
+        "name": "username_to_uuid",
+        "arguments": {
+          "username": "Ninja"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"username_to_uuid\", \"arguments\": {\"username\": \"LazarBeam\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"username_to_uuid\", \"arguments\": {\"username\": \"MrBeast\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"username_to_uuid\", \"arguments\": {\"username\": \"Ninja\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 55541,
+    "query": "Please provide me with the location suggestions for 'Downtown Dubai' and 'Dubai Sports City' in English. What about 'Dubai Hills Estate' and 'Jumeirah Village Circle' in Arabic?",
+    "expected": [
+      {
+        "name": "auto_complete",
+        "arguments": {
+          "query": "Downtown Dubai",
+          "lang": "en"
+        }
+      },
+      {
+        "name": "auto_complete",
+        "arguments": {
+          "query": "Dubai Sports City",
+          "lang": "en"
+        }
+      },
+      {
+        "name": "auto_complete",
+        "arguments": {
+          "query": "Dubai Hills Estate",
+          "lang": "ar"
+        }
+      },
+      {
+        "name": "auto_complete",
+        "arguments": {
+          "query": "Jumeirah Village Circle",
+          "lang": "ar"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "auto_complete",
+        "arguments": {
+          "query": "Downtown Dubai",
+          "lang": "en"
+        }
+      },
+      {
+        "name": "auto_complete",
+        "arguments": {
+          "query": "Dubai Sports City",
+          "lang": "en"
+        }
+      },
+      {
+        "name": "auto_complete",
+        "arguments": {
+          "query": "Dubai Hills Estate",
+          "lang": "ar"
+        }
+      },
+      {
+        "name": "auto_complete",
+        "arguments": {
+          "query": "Jumeirah Village Circle",
+          "lang": "ar"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"auto_complete\", \"arguments\": {\"query\": \"Downtown Dubai\", \"lang\": \"en\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"auto_complete\", \"arguments\": {\"query\": \"Dubai Sports City\", \"lang\": \"en\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"auto_complete\", \"arguments\": {\"query\": \"Dubai Hills Estate\", \"lang\": \"ar\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"auto_complete\", \"arguments\": {\"query\": \"Jumeirah Village Circle\", \"lang\": \"ar\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 22541,
+    "query": "Can you help me order 5 loaves of bread and 3 cartons of milk from the Safeway in Palo Alto, CA?",
+    "expected": [
+      {
+        "name": "place_safeway_order",
+        "arguments": {
+          "location": "Palo Alto, CA",
+          "items": [
+            "bread",
+            "milk"
+          ],
+          "quantity": [
+            5,
+            3
+          ]
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "place_safeway_order",
+        "arguments": {
+          "location": "Palo Alto, CA",
+          "items": [
+            "bread",
+            "milk"
+          ],
+          "quantity": [
+            5,
+            3
+          ]
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"place_safeway_order\", \"arguments\": {\"location\": \"Palo Alto, CA\", \"items\": [\"bread\", \"milk\"], \"quantity\": [5, 3]}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 39565,
+    "query": "Consider the data set (1,1), (2,4), (3,9), (4,16), (5,25). What is the predicted y-value for x=6?",
+    "expected": [
+      {
+        "name": "linear_regression_prediction",
+        "arguments": {
+          "x_values": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "y_values": [
+            1,
+            4,
+            9,
+            16,
+            25
+          ],
+          "target_x": 6
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "linear_regression_prediction",
+        "arguments": {
+          "x_values": "[1, 2, 3, 4, 5]",
+          "y_values": "[1, 4, 9, 16, 25]",
+          "target_x": 6
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"linear_regression_prediction\", \"arguments\": {\"x_values\": \"[1, 2, 3, 4, 5]\", \"y_values\": \"[1, 4, 9, 16, 25]\", \"target_x\": 6}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 17335,
+    "query": "Retrieve the annual income statement for Apple Inc. in English and then the quarterly income statement for Microsoft in French.",
+    "expected": [
+      {
+        "name": "company_income_statement",
+        "arguments": {
+          "symbol": "AAPL",
+          "period": "ANNUAL",
+          "language": "en"
+        }
+      },
+      {
+        "name": "company_income_statement",
+        "arguments": {
+          "symbol": "MSFT",
+          "period": "QUARTERLY",
+          "language": "fr"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "company_income_statement",
+        "arguments": {
+          "symbol": "AAPL",
+          "period": "ANNUAL",
+          "language": "en"
+        }
+      },
+      {
+        "name": "company_income_statement",
+        "arguments": {
+          "symbol": "MSFT",
+          "period": "QUARTERLY",
+          "language": "fr"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"company_income_statement\", \"arguments\": {\"symbol\": \"AAPL\", \"period\": \"ANNUAL\", \"language\": \"en\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"company_income_statement\", \"arguments\": {\"symbol\": \"MSFT\", \"period\": \"QUARTERLY\", \"language\": \"fr\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 52895,
+    "query": "Can you find torrents for the TV show 'The Office'? I need 12 results on the first page. Additionally, search for 8 results of the movie 'Pulp Fiction' on the third page.",
+    "expected": [
+      {
+        "name": "search_torrents",
+        "arguments": {
+          "keywords": "The Office",
+          "quantity": 12,
+          "page": 1
+        }
+      },
+      {
+        "name": "search_torrents",
+        "arguments": {
+          "keywords": "Pulp Fiction",
+          "quantity": 8,
+          "page": 3
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "search_torrents",
+        "arguments": {
+          "keywords": "The Office",
+          "quantity": 12,
+          "page": 1
+        }
+      },
+      {
+        "name": "search_torrents",
+        "arguments": {
+          "keywords": "Pulp Fiction",
+          "quantity": 8,
+          "page": 3
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"search_torrents\", \"arguments\": {\"keywords\": \"The Office\", \"quantity\": 12, \"page\": 1}}\n</tool_call>\n<tool_call>\n{\"name\": \"search_torrents\", \"arguments\": {\"keywords\": \"Pulp Fiction\", \"quantity\": 8, \"page\": 3}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 2847,
+    "query": "Fetch the ticker data for Ethereum in USD and Euro markets.",
+    "expected": [
+      {
+        "name": "ticker_per_symbol",
+        "arguments": {
+          "market": "global",
+          "symbol": "ETHUSD"
+        }
+      },
+      {
+        "name": "ticker_per_symbol",
+        "arguments": {
+          "market": "global",
+          "symbol": "ETHEUR"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "ticker_per_symbol",
+        "arguments": {
+          "market": "global",
+          "symbol": "ETHUSD"
+        }
+      },
+      {
+        "name": "ticker_per_symbol",
+        "arguments": {
+          "market": "global",
+          "symbol": "EURETH"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"ticker_per_symbol\", \"arguments\": {\"market\": \"global\", \"symbol\": \"ETHUSD\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"ticker_per_symbol\", \"arguments\": {\"market\": \"global\", \"symbol\": \"EURETH\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 47823,
+    "query": "A group of 20 individuals has an uneven distribution of extroverts and introverts, with 15 extroverts and only 5 introverts. What can you say about their social dynamics?",
+    "expected": [
+      {
+        "name": "analyze_social_group_dynamics",
+        "arguments": {
+          "total": 20,
+          "extroverts": 15,
+          "introverts": 5
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "analyze_social_group_dynamics",
+        "arguments": {
+          "total": 20,
+          "extroverts": 15,
+          "introverts": 5
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"analyze_social_group_dynamics\", \"arguments\": {\"total\": 20, \"extroverts\": 15, \"introverts\": 5}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 30108,
+    "query": "What is the batting average of a baseball player who has 35 hits in 100 at-bats, rounded to 2 decimal places?",
+    "expected": [
+      {
+        "name": "batting_average",
+        "arguments": {
+          "num_hits": 35,
+          "num_at_bats": 100,
+          "precision": 2
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "batting_average",
+        "arguments": {
+          "num_hits": 35,
+          "num_at_bats": 100,
+          "precision": 2
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"batting_average\", \"arguments\": {\"num_hits\": 35, \"num_at_bats\": 100, \"precision\": 2}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 35142,
+    "query": "Is 64 a power of 4 and what is the future value of a $500 investment with a 3% annual interest rate after 10 years?",
+    "expected": [
+      {
+        "name": "is_power",
+        "arguments": {
+          "num": 64,
+          "base": 4
+        }
+      },
+      {
+        "name": "future_investment_value",
+        "arguments": {
+          "present_value": 500,
+          "annual_interest_rate": 0.03,
+          "years": 10
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "is_power",
+        "arguments": {
+          "num": 64,
+          "base": 4
+        }
+      },
+      {
+        "name": "future_investment_value",
+        "arguments": {
+          "present_value": 500,
+          "annual_interest_rate": 0.03,
+          "years": 10
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"is_power\", \"arguments\": {\"num\": 64, \"base\": 4}}\n</tool_call>\n<tool_call>\n{\"name\": \"future_investment_value\", \"arguments\": {\"present_value\": 500, \"annual_interest_rate\": 0.03, \"years\": 10}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 8180,
+    "query": "Calculate the compound interest for an initial investment of $15000 at an annual interest rate of 4.5% compounded semi-annually for 10 years.",
+    "expected": [
+      {
+        "name": "compound_interest",
+        "arguments": {
+          "principal": 15000,
+          "rate": 0.045,
+          "time": 10,
+          "n": 2
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "compound_interest",
+        "arguments": {
+          "principal": 15000,
+          "rate": 0.045,
+          "time": 10,
+          "n": 2
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"compound_interest\", \"arguments\": {\"principal\": 15000, \"rate\": 0.045, \"time\": 10, \"n\": 2}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 24807,
+    "query": "What is the electric potential energy when the charge is 2.5 Coulombs and the voltage is 15 volts? Also, find the 2nd smallest number in the list [8, 4, 12, 6].",
+    "expected": [
+      {
+        "name": "potential_energy",
+        "arguments": {
+          "charge": 2.5,
+          "voltage": 15
+        }
+      },
+      {
+        "name": "find_kth_smallest_number",
+        "arguments": {
+          "nums": [
+            8,
+            4,
+            12,
+            6
+          ],
+          "k": 2
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "potential_energy",
+        "arguments": {
+          "charge": 2.5,
+          "voltage": 15
+        }
+      },
+      {
+        "name": "find_kth_smallest_number",
+        "arguments": {
+          "nums": "[8, 4, 12, 6]",
+          "k": 2
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"potential_energy\", \"arguments\": {\"charge\": 2.5, \"voltage\": 15}}\n</tool_call>\n<tool_call>\n{\"name\": \"find_kth_smallest_number\", \"arguments\": {\"nums\": \"[8, 4, 12, 6]\", \"k\": 2}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 5164,
+    "query": "I need to know the rewards for the 'CoolCatsNFT' collection and also the coordinates for a 5x5 grid around Berlin.",
+    "expected": [
+      {
+        "name": "retrieve_rewards",
+        "arguments": {
+          "slug": "CoolCatsNFT"
+        }
+      },
+      {
+        "name": "calculate_grid_coordinate_points",
+        "arguments": {
+          "grid_size": "5",
+          "lng": "13.404954",
+          "lat": "52.520008",
+          "radius": "1"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "retrieve_rewards",
+        "arguments": {
+          "slug": "CoolCatsNFT"
+        }
+      },
+      {
+        "name": "calculate_grid_coordinate_points",
+        "arguments": {
+          "radius": "1",
+          "lng": "13.4050",
+          "grid_size": "5",
+          "lat": "52.5200",
+          "radius_units": "km"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"retrieve_rewards\", \"arguments\": {\"slug\": \"CoolCatsNFT\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"calculate_grid_coordinate_points\", \"arguments\": {\"radius\": \"1\", \"lng\": \"13.4050\", \"grid_size\": \"5\", \"lat\": \"52.5200\", \"radius_units\": \"km\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 36178,
+    "query": "I need to know the esports bans for event ID 67890, and can you also check if there are any cricket fixtures scheduled for April 1, 2023?",
+    "expected": [
+      {
+        "name": "bans_esports",
+        "arguments": {
+          "event_id": 67890
+        }
+      },
+      {
+        "name": "fixtures_by_date",
+        "arguments": {
+          "date": "2023-04-01"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "bans_esports",
+        "arguments": {
+          "event_id": 67890
+        }
+      },
+      {
+        "name": "fixtures_by_date",
+        "arguments": {
+          "date": "2023-04-01"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"bans_esports\", \"arguments\": {\"event_id\": 67890}}\n</tool_call>\n<tool_call>\n{\"name\": \"fixtures_by_date\", \"arguments\": {\"date\": \"2023-04-01\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 19213,
+    "query": "I'm a golf enthusiast and want to know the upcoming fixtures for the European Tour next year. Additionally, I'd like to see the fixtures for the Asian Tour this year.",
+    "expected": [
+      {
+        "name": "fixtures",
+        "arguments": {
+          "tour_id": 2,
+          "season_id": 2024
+        }
+      },
+      {
+        "name": "fixtures",
+        "arguments": {
+          "tour_id": 3,
+          "season_id": 2023
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "fixtures",
+        "arguments": {
+          "tour_id": 3,
+          "season_id": 2024
+        }
+      },
+      {
+        "name": "fixtures",
+        "arguments": {
+          "tour_id": 4,
+          "season_id": 2023
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"fixtures\", \"arguments\": {\"tour_id\": 3, \"season_id\": 2024}}\n</tool_call>\n<tool_call>\n{\"name\": \"fixtures\", \"arguments\": {\"tour_id\": 4, \"season_id\": 2023}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 54355,
+    "query": "What is the probability of drawing 2 jacks from a deck of 52 cards, and what is the compound interest of an initial $5000 investment with an annual interest rate of 4% for 7 years compounded semiannually?",
+    "expected": [
+      {
+        "name": "calculate_card_game_probability",
+        "arguments": {
+          "total_cards": 52,
+          "desired_cards": 4,
+          "cards_drawn": 2
+        }
+      },
+      {
+        "name": "compound_interest",
+        "arguments": {
+          "principal": 5000,
+          "rate": 0.04,
+          "time": 7,
+          "n": 2
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "calculate_card_game_probability",
+        "arguments": {
+          "total_cards": 52,
+          "desired_cards": 4,
+          "cards_drawn": 2
+        }
+      },
+      {
+        "name": "compound_interest",
+        "arguments": {
+          "principal": 5000,
+          "rate": 0.04,
+          "time": 7,
+          "n": 2
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"calculate_card_game_probability\", \"arguments\": {\"total_cards\": 52, \"desired_cards\": 4, \"cards_drawn\": 2}}\n</tool_call>\n<tool_call>\n{\"name\": \"compound_interest\", \"arguments\": {\"principal\": 5000, \"rate\": 0.04, \"time\": 7, \"n\": 2}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 41198,
+    "query": "I need to find the specifications of a Suzuki GSX-R1000 motorcycle using the 'specifications_by_make_model' function. Can you also help me test the endpoint '5' using the 'dinotest' function?",
+    "expected": [
+      {
+        "name": "specifications_by_make_model",
+        "arguments": {
+          "make": "Suzuki",
+          "model": "GSX-R1000"
+        }
+      },
+      {
+        "name": "dinotest",
+        "arguments": {
+          "num": "5"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "specifications_by_make_model",
+        "arguments": {
+          "make": "Suzuki",
+          "model": "GSX-R1000"
+        }
+      },
+      {
+        "name": "dinotest",
+        "arguments": {
+          "num": "5"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"specifications_by_make_model\", \"arguments\": {\"make\": \"Suzuki\", \"model\": \"GSX-R1000\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"dinotest\", \"arguments\": {\"num\": \"5\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 40535,
+    "query": "What are the Köppen climate classification codes for the locations with longitude 77.2167 and latitude 28.6667, as well as with longitude -74.0059 and latitude 40.7128?",
+    "expected": [
+      {
+        "name": "classification",
+        "arguments": {
+          "lon": "77.2167",
+          "lat": "28.6667"
+        }
+      },
+      {
+        "name": "classification",
+        "arguments": {
+          "lon": "-74.0059",
+          "lat": "40.7128"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "classification",
+        "arguments": {
+          "lon": "77.2167",
+          "lat": "28.6667"
+        }
+      },
+      {
+        "name": "classification",
+        "arguments": {
+          "lon": "-74.0059",
+          "lat": "40.7128"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"classification\", \"arguments\": {\"lon\": \"77.2167\", \"lat\": \"28.6667\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"classification\", \"arguments\": {\"lon\": \"-74.0059\", \"lat\": \"40.7128\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 58028,
+    "query": "Retrieve the press releases for Tesla on page 1.",
+    "expected": [
+      {
+        "name": "symbols_press_releases",
+        "arguments": {
+          "ticker_slug": "tsla",
+          "page_number": 1
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "symbols_press_releases",
+        "arguments": {
+          "ticker_slug": "tesla",
+          "page_number": 1
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"symbols_press_releases\", \"arguments\": {\"ticker_slug\": \"tesla\", \"page_number\": 1}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 56472,
+    "query": "Get the list of videos from the YouTube channel with ID 'UC-lHJZR3Gqxm24_Vd_AJ5Yw' in English and filter them by the latest videos. Also, generate a meme with 'Python' as the liked item and 'Java' as the hated item.",
+    "expected": [
+      {
+        "name": "channel_videos",
+        "arguments": {
+          "is_id": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+          "hl": "en",
+          "filter": "videos_latest"
+        }
+      },
+      {
+        "name": "drakelikehate",
+        "arguments": {
+          "text1": "Python",
+          "text2": "Java"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "channel_videos",
+        "arguments": {
+          "is_id": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+          "hl": "en",
+          "filter": "videos_latest"
+        }
+      },
+      {
+        "name": "drakelikehate",
+        "arguments": {
+          "text1": "Python",
+          "text2": "Java"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"channel_videos\", \"arguments\": {\"is_id\": \"UC-lHJZR3Gqxm24_Vd_AJ5Yw\", \"hl\": \"en\", \"filter\": \"videos_latest\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"drakelikehate\", \"arguments\": {\"text1\": \"Python\", \"text2\": \"Java\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 23700,
+    "query": "Can you find the longest palindromic substring in the sentence 'Able was I ere I saw Elba'? Also, what is the binary addition of '10101' and '1101'?",
+    "expected": [
+      {
+        "name": "find_longest_palindromic_substring",
+        "arguments": {
+          "s": "Able was I ere I saw Elba"
+        }
+      },
+      {
+        "name": "binary_addition",
+        "arguments": {
+          "a": "10101",
+          "b": "1101"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "find_longest_palindromic_substring",
+        "arguments": {
+          "s": "Able was I ere I saw Elba"
+        }
+      },
+      {
+        "name": "binary_addition",
+        "arguments": {
+          "a": "10101",
+          "b": "1101"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"find_longest_palindromic_substring\", \"arguments\": {\"s\": \"Able was I ere I saw Elba\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"binary_addition\", \"arguments\": {\"a\": \"10101\", \"b\": \"1101\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 37837,
+    "query": "Could you find the new TV specials added to Watchmode between March 1, 2023, and April 30, 2023, with 250 titles per page? In addition, provide the recent animes from page number 2 and a riddle with the keyword 'love'.",
+    "expected": [
+      {
+        "name": "new_titles",
+        "arguments": {
+          "page": 1,
+          "types": "tv_special",
+          "limit": 250,
+          "start_date": 20230301,
+          "end_date": 20230430
+        }
+      },
+      {
+        "name": "getrecentanimes",
+        "arguments": {
+          "pagenumber": 2
+        }
+      },
+      {
+        "name": "riddle_by_keyword",
+        "arguments": {
+          "keyword": "love"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "new_titles",
+        "arguments": {
+          "start_date": 20230301,
+          "end_date": 20230430,
+          "types": "tv_special",
+          "limit": 250
+        }
+      },
+      {
+        "name": "getrecentanimes",
+        "arguments": {
+          "pagenumber": 2
+        }
+      },
+      {
+        "name": "riddle_by_keyword",
+        "arguments": {
+          "keyword": "love"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"new_titles\", \"arguments\": {\"start_date\": 20230301, \"end_date\": 20230430, \"types\": \"tv_special\", \"limit\": 250}}\n</tool_call>\n<tool_call>\n{\"name\": \"getrecentanimes\", \"arguments\": {\"pagenumber\": 2}}\n</tool_call>\n<tool_call>\n{\"name\": \"riddle_by_keyword\", \"arguments\": {\"keyword\": \"love\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 12601,
+    "query": "Generate a social media caption for a post about 'new_yoga_mat' with a description 'perfect for home workouts'.",
+    "expected": [
+      {
+        "name": "social_media_caption",
+        "arguments": {
+          "name": "new_yoga_mat",
+          "description": "perfect for home workouts"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "social_media_caption",
+        "arguments": {
+          "name": "new_yoga_mat",
+          "description": "perfect for home workouts"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"social_media_caption\", \"arguments\": {\"name\": \"new_yoga_mat\", \"description\": \"perfect for home workouts\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 46174,
+    "query": "Check if 16, 32, and 64 are powers of two.",
+    "expected": [
+      {
+        "name": "is_power_of_two",
+        "arguments": {
+          "num": 16
+        }
+      },
+      {
+        "name": "is_power_of_two",
+        "arguments": {
+          "num": 32
+        }
+      },
+      {
+        "name": "is_power_of_two",
+        "arguments": {
+          "num": 64
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "is_power_of_two",
+        "arguments": {
+          "num": 16
+        }
+      },
+      {
+        "name": "is_power_of_two",
+        "arguments": {
+          "num": 32
+        }
+      },
+      {
+        "name": "is_power_of_two",
+        "arguments": {
+          "num": 64
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"is_power_of_two\", \"arguments\": {\"num\": 16}}\n</tool_call>\n<tool_call>\n{\"name\": \"is_power_of_two\", \"arguments\": {\"num\": 32}}\n</tool_call>\n<tool_call>\n{\"name\": \"is_power_of_two\", \"arguments\": {\"num\": 64}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 4558,
+    "query": "Reverse the phrase 'Python is fun' and determine if 'Dormitory' and 'Dirty Room' are anagrams.",
+    "expected": [
+      {
+        "name": "reverse_words",
+        "arguments": {
+          "sentence": "Python is fun"
+        }
+      },
+      {
+        "name": "is_anagram",
+        "arguments": {
+          "word1": "Dormitory",
+          "word2": "Dirty Room"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "reverse_words",
+        "arguments": {
+          "sentence": "Python is fun"
+        }
+      },
+      {
+        "name": "is_anagram",
+        "arguments": {
+          "word1": "Dormitory",
+          "word2": "Dirty Room"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"reverse_words\", \"arguments\": {\"sentence\": \"Python is fun\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"is_anagram\", \"arguments\": {\"word1\": \"Dormitory\", \"word2\": \"Dirty Room\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 3003,
+    "query": "Retrieve real estate transactions for zipcode '90210' from the first page.",
+    "expected": [
+      {
+        "name": "transactions",
+        "arguments": {
+          "zipcode": "90210"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "transactions",
+        "arguments": {
+          "zipcode": "90210"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"transactions\", \"arguments\": {\"zipcode\": \"90210\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 43336,
+    "query": "Retrieve products from the first 3 pages of the Nike Shopify store.",
+    "expected": [
+      {
+        "name": "shopify_store_products",
+        "arguments": {
+          "page": 1,
+          "url": "https://nike.com"
+        }
+      },
+      {
+        "name": "shopify_store_products",
+        "arguments": {
+          "page": 2,
+          "url": "https://nike.com"
+        }
+      },
+      {
+        "name": "shopify_store_products",
+        "arguments": {
+          "page": 3,
+          "url": "https://nike.com"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "shopify_store_products",
+        "arguments": {
+          "page": 1,
+          "url": "https://nike.myshopify.com"
+        }
+      },
+      {
+        "name": "shopify_store_products",
+        "arguments": {
+          "page": 2,
+          "url": "https://nike.myshopify.com"
+        }
+      },
+      {
+        "name": "shopify_store_products",
+        "arguments": {
+          "page": 3,
+          "url": "https://nike.myshopify.com"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"shopify_store_products\", \"arguments\": {\"page\": 1, \"url\": \"https://nike.myshopify.com\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"shopify_store_products\", \"arguments\": {\"page\": 2, \"url\": \"https://nike.myshopify.com\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"shopify_store_products\", \"arguments\": {\"page\": 3, \"url\": \"https://nike.myshopify.com\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 14935,
+    "query": "What are the playlists that discovered Adele? And, could you get the top 3 summer songs of all time?",
+    "expected": [
+      {
+        "name": "artist_discovered_on",
+        "arguments": {
+          "is_id": "Adele"
+        }
+      },
+      {
+        "name": "greatest_of_all_time_songs_of_the_summer",
+        "arguments": {
+          "range": "1-3"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "artist_discovered_on",
+        "arguments": {
+          "is_id": "6eUKW0XnK6u7Yv4uRjJvOa"
+        }
+      },
+      {
+        "name": "greatest_of_all_time_songs_of_the_summer",
+        "arguments": {
+          "range": "1-3"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"artist_discovered_on\", \"arguments\": {\"is_id\": \"6eUKW0XnK6u7Yv4uRjJvOa\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"greatest_of_all_time_songs_of_the_summer\", \"arguments\": {\"range\": \"1-3\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 50663,
+    "query": "I'm planning to invest $20,000, with an additional $5,000 each year for the next 10 years. The expected annual return rate is 6%, and inflation rates are expected to be 2%, 2%, 2%, 2%, 2%, 2%, 2%, 2%, 2%, and 2%. I want to know the projected value of my investment after 10 years, adjusted for inflation.",
+    "expected": [
+      {
+        "name": "project_investment_growth",
+        "arguments": {
+          "principal": 20000,
+          "annual_addition": 5000,
+          "years": 10,
+          "return_rate": 0.06,
+          "inflation": "[0.02] * 10"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "project_investment_growth",
+        "arguments": {
+          "principal": 20000,
+          "annual_addition": 5000,
+          "years": 10,
+          "return_rate": 0.06,
+          "inflation": "[0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02]",
+          "inflation_adjusted": true
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"project_investment_growth\", \"arguments\": {\"principal\": 20000, \"annual_addition\": 5000, \"years\": 10, \"return_rate\": 0.06, \"inflation\": \"[0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02]\", \"inflation_adjusted\": true}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 18965,
+    "query": "List all moves that Squirtle can learn.",
+    "expected": [
+      {
+        "name": "get_pokemon_move_info",
+        "arguments": {
+          "pokemon_name": "squirtle"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_pokemon_move_info",
+        "arguments": {
+          "pokemon_name": "squirtle"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"get_pokemon_move_info\", \"arguments\": {\"pokemon_name\": \"squirtle\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 5229,
+    "query": "Could you provide the current weather conditions and a 5-day forecast for New York City, including air quality data but no weather alerts, in French?",
+    "expected": [
+      {
+        "name": "local_weather_api",
+        "arguments": {
+          "q": "New York City",
+          "aqi": "yes",
+          "lang": "fr",
+          "num_of_days": 5,
+          "alerts": "no"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "local_weather_api",
+        "arguments": {
+          "q": "New York City",
+          "aqi": "yes",
+          "num_of_days": 5,
+          "lang": "fr"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"local_weather_api\", \"arguments\": {\"q\": \"New York City\", \"aqi\": \"yes\", \"num_of_days\": 5, \"lang\": \"fr\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 56054,
+    "query": "Determine the longest common prefix among the strings ['flower', 'flow', 'flight'] and check if 123 is an Armstrong number.",
+    "expected": [
+      {
+        "name": "longest_common_prefix",
+        "arguments": {
+          "strs": [
+            "flower",
+            "flow",
+            "flight"
+          ]
+        }
+      },
+      {
+        "name": "is_armstrong_number",
+        "arguments": {
+          "num": 123
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "longest_common_prefix",
+        "arguments": {
+          "strs": [
+            "flower",
+            "flow",
+            "flight"
+          ]
+        }
+      },
+      {
+        "name": "is_armstrong_number",
+        "arguments": {
+          "num": 123
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"longest_common_prefix\", \"arguments\": {\"strs\": [\"flower\", \"flow\", \"flight\"]}}\n</tool_call>\n<tool_call>\n{\"name\": \"is_armstrong_number\", \"arguments\": {\"num\": 123}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 15256,
+    "query": "I need the event details for event ID 12345. Also, provide the summary for NCAA Final Four identifier '2023-champion'.",
+    "expected": [
+      {
+        "name": "event_data",
+        "arguments": {
+          "event_id": 12345
+        }
+      },
+      {
+        "name": "summary",
+        "arguments": {
+          "identifier": "2023-champion"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "event_data",
+        "arguments": {
+          "event_id": 12345
+        }
+      },
+      {
+        "name": "summary",
+        "arguments": {
+          "identifier": "2023-champion"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"event_data\", \"arguments\": {\"event_id\": 12345}}\n</tool_call>\n<tool_call>\n{\"name\": \"summary\", \"arguments\": {\"identifier\": \"2023-champion\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 56785,
+    "query": "What are the top 2 images of cats playing? Also, what are the top 4 images of dogs sleeping?",
+    "expected": [
+      {
+        "name": "search",
+        "arguments": {
+          "q": "cats playing",
+          "number": 2
+        }
+      },
+      {
+        "name": "search",
+        "arguments": {
+          "q": "dogs sleeping",
+          "number": 4
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "search",
+        "arguments": {
+          "q": "cats playing",
+          "number": 2
+        }
+      },
+      {
+        "name": "search",
+        "arguments": {
+          "q": "dogs sleeping",
+          "number": 4
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"search\", \"arguments\": {\"q\": \"cats playing\", \"number\": 2}}\n</tool_call>\n<tool_call>\n{\"name\": \"search\", \"arguments\": {\"q\": \"dogs sleeping\", \"number\": 4}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 6619,
+    "query": "I need to verify if the email addresses for our new employees are correct. They are: new_hire1@company.com, new_hire2@company.net.",
+    "expected": [
+      {
+        "name": "validate_email",
+        "arguments": {
+          "email": "new_hire1@company.com"
+        }
+      },
+      {
+        "name": "validate_email",
+        "arguments": {
+          "email": "new_hire2@company.net"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "validate_email",
+        "arguments": {
+          "email": "new_hire1@company.com"
+        }
+      },
+      {
+        "name": "validate_email",
+        "arguments": {
+          "email": "new_hire2@company.net"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"validate_email\", \"arguments\": {\"email\": \"new_hire1@company.com\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"validate_email\", \"arguments\": {\"email\": \"new_hire2@company.net\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 24911,
+    "query": "Could you fetch the Commodity Channel Index for AAPL stock over the last 60 data points using a 15min interval and a time period of 10?",
+    "expected": [
+      {
+        "name": "cci",
+        "arguments": {
+          "symbol": "AAPL",
+          "interval": "15min",
+          "outputsize": 60,
+          "time_period": 10
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "cci",
+        "arguments": {
+          "symbol": "AAPL",
+          "interval": "15min",
+          "outputsize": 60,
+          "time_period": 10
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"cci\", \"arguments\": {\"symbol\": \"AAPL\", \"interval\": \"15min\", \"outputsize\": 60, \"time_period\": 10}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 18217,
+    "query": "Retrieve 'chassisSuspensionBrakesAndWheels' specifications for the motorcycle article 'YAMAHA_YZF_R1'.",
+    "expected": [
+      {
+        "name": "specifications_by_group",
+        "arguments": {
+          "specs": "chassisSuspensionBrakesAndWheels",
+          "article": "YAMAHA_YZF_R1"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "specifications_by_group",
+        "arguments": {
+          "specs": "chassisSuspensionBrakesAndWheels",
+          "article": "YAMAHA_YZF_R1"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"specifications_by_group\", \"arguments\": {\"specs\": \"chassisSuspensionBrakesAndWheels\", \"article\": \"YAMAHA_YZF_R1\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 29714,
+    "query": "Calculate the probability of getting a total of 15 when rolling 3 dice, each with 8 faces.",
+    "expected": [
+      {
+        "name": "dice_roll_probability",
+        "arguments": {
+          "target_sum": 15,
+          "num_dice": 3,
+          "num_faces": 8
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "dice_roll_probability",
+        "arguments": {
+          "target_sum": 15,
+          "num_dice": 3,
+          "num_faces": 8
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"dice_roll_probability\", \"arguments\": {\"target_sum\": 15, \"num_dice\": 3, \"num_faces\": 8}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 41660,
+    "query": "Place an order for 'apples', 'bananas', and 'oranges' in a medium order size at the 'San Francisco' Whole Foods location.",
+    "expected": [
+      {
+        "name": "whole_foods_order",
+        "arguments": {
+          "store_location": "San Francisco",
+          "item_list": [
+            "apples",
+            "bananas",
+            "oranges"
+          ],
+          "order_size": "medium"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "whole_foods_order",
+        "arguments": {
+          "store_location": "San Francisco",
+          "item_list": [
+            "apples",
+            "bananas",
+            "oranges"
+          ],
+          "order_size": "medium"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"whole_foods_order\", \"arguments\": {\"store_location\": \"San Francisco\", \"item_list\": [\"apples\", \"bananas\", \"oranges\"], \"order_size\": \"medium\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 54664,
+    "query": "What would it cost to translate 5000 words from English to Spanish about the topic of 'medicine'?",
+    "expected": [
+      {
+        "name": "get_price_info_for_word_count",
+        "arguments": {
+          "words": 5000,
+          "source_language": "en",
+          "target_language": "es",
+          "topic": "medicine"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_price_info_for_word_count",
+        "arguments": {
+          "words": 5000,
+          "source_language": "en",
+          "target_language": "es",
+          "topic": "medicine"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"get_price_info_for_word_count\", \"arguments\": {\"words\": 5000, \"source_language\": \"en\", \"target_language\": \"es\", \"topic\": \"medicine\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 23909,
+    "query": "Validate if the email 'test@example.com' is disposable.",
+    "expected": [
+      {
+        "name": "emailvalidation",
+        "arguments": {
+          "email": "test@example.com"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "emailvalidation",
+        "arguments": {
+          "email": "test@example.com"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"emailvalidation\", \"arguments\": {\"email\": \"test@example.com\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 10659,
+    "query": "Get the competition ID details for competition ID 202, and fetch innings data for cricket event ID 34567.",
+    "expected": [
+      {
+        "name": "getcompetitionsid",
+        "arguments": {
+          "is_id": 202
+        }
+      },
+      {
+        "name": "innings_cricket",
+        "arguments": {
+          "event_id": 34567
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "getcompetitionsid",
+        "arguments": {
+          "is_id": 202
+        }
+      },
+      {
+        "name": "innings_cricket",
+        "arguments": {
+          "event_id": 34567
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"getcompetitionsid\", \"arguments\": {\"is_id\": 202}}\n</tool_call>\n<tool_call>\n{\"name\": \"innings_cricket\", \"arguments\": {\"event_id\": 34567}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 24260,
+    "query": "Provide the names of all museums in Cairo and the top 3 parks in Alexandria.",
+    "expected": [
+      {
+        "name": "facilities_lookup",
+        "arguments": {
+          "gov": "Cairo",
+          "type": "museum"
+        }
+      },
+      {
+        "name": "facilities_lookup",
+        "arguments": {
+          "gov": "Alexandria",
+          "type": "park",
+          "limit": "3"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "facilities_lookup",
+        "arguments": {
+          "gov": "Cairo",
+          "type": "museum",
+          "city": "Cairo"
+        }
+      },
+      {
+        "name": "facilities_lookup",
+        "arguments": {
+          "gov": "Alexandria",
+          "type": "park",
+          "limit": "3"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"facilities_lookup\", \"arguments\": {\"gov\": \"Cairo\", \"type\": \"museum\", \"city\": \"Cairo\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"facilities_lookup\", \"arguments\": {\"gov\": \"Alexandria\", \"type\": \"park\", \"limit\": \"3\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": false,
+    "exact_match": false
+  },
+  {
+    "id": 23283,
+    "query": "Retrieve the first page of future Azure events.",
+    "expected": [
+      {
+        "name": "getfutureevents",
+        "arguments": {
+          "page": 1
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "getfutureevents",
+        "arguments": {
+          "page": 1
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"getfutureevents\", \"arguments\": {\"page\": 1}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 13730,
+    "query": "Compute the area of a circle with a radius of 5 meters.",
+    "expected": [
+      {
+        "name": "circle_area",
+        "arguments": {
+          "radius": 5
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "circle_area",
+        "arguments": {
+          "radius": 5
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"circle_area\", \"arguments\": {\"radius\": 5}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  },
+  {
+    "id": 43920,
+    "query": "Analyze the website traffic and key metrics for 'facebook.com' using the RapidAPI service.",
+    "expected": [
+      {
+        "name": "get_analysis",
+        "arguments": {
+          "domain": "facebook.com"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_analysis",
+        "arguments": {
+          "domain": "facebook.com"
+        }
+      }
+    ],
+    "raw_output": "<tool_call>\n{\"name\": \"get_analysis\", \"arguments\": {\"domain\": \"facebook.com\"}}\n</tool_call>",
+    "parse_ok": true,
+    "name_correct": true,
+    "args_correct": true,
+    "exact_match": true
+  }
+]

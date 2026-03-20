@@ -1,0 +1,8 @@
+unsloth[cu124]
+torch
+transformers
+datasets
+trl
+peft
+bitsandbytes
+accelerate

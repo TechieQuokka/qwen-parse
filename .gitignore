@@ -1,0 +1,20 @@
+# Model outputs (large files)
+output/
+unsloth_compiled_cache/
+
+# Raw dataset (large files)
+xlam_function_calling_60k.json
+xlam_prepared.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
